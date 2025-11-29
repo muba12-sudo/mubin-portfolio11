@@ -1,0 +1,12 @@
+# Clone the repo
+git clone https://github.com/your-username/mubin-portfolio.git
+cd mubin-portfolio
+
+# Copy your website files here (index.html, image/, css/)
+
+# Stage and commit
+git add .
+git commit -m "Initial upload of portfolio website"
+
+# Push to GitHub
+git push origin main
